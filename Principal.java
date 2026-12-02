@@ -368,6 +368,48 @@ public final class Principal {
         saida.write('\n');
     }
 
-    
+    private static void processar(BufferedReader entrada, BufferedWriter saida) throws IOException {
+        Multiconjunto conjunto = new Multiconjunto();
+        String linha;
+        while ((linha = entrada.readLine()) != null) {
+            StringTokenizer partes = new StringTokenizer(linha);
+            if (!partes.hasMoreTokens()) continue;
+            String operacao = partes.nextToken();
+            switch (operacao) {
+                case "INC":
+                    conjunto.incluir(lerChave(partes.nextToken()));
+                    break;
+                case "REM":
+                    conjunto.remover(lerChave(partes.nextToken()));
+                    break;
+                case "SUC":
+                    long sucessor = conjunto.sucessor(lerChave(partes.nextToken()));
+                    escreverLinha(saida, linha);
+                    escreverLinha(saida, sucessor == AUSENTE ? "inf" : Long.toString(sucessor));
+                    break;
+                case "PRE":
+                    long predecessor = conjunto.predecessor(lerChave(partes.nextToken()));
+                    escreverLinha(saida, linha);
+                    escreverLinha(saida, predecessor == AUSENTE ? "-inf" : Long.toString(predecessor));
+                    break;
+                case "IMP":
+                    escreverLinha(saida, linha);
+                    conjunto.imprimir(saida);
+                    break;
+                default:
+                    throw new IllegalArgumentException("Operação desconhecida: " + operacao);
+            }
+        }
+        saida.flush();
+    }
+
+    // O Makefile entrega o caminho do arquivo. Sem argumento, lê a entrada padrão.
+    public static void main(String[] argumentos) throws IOException {
+        try (BufferedReader entrada = argumentos.length == 0
+                ? new BufferedReader(new InputStreamReader(System.in, StandardCharsets.UTF_8))
+                : Files.newBufferedReader(Path.of(argumentos[0]), StandardCharsets.UTF_8)) {
+            BufferedWriter saida = new BufferedWriter(new OutputStreamWriter(System.out, StandardCharsets.UTF_8));
+            processar(entrada, saida);
+        }
     }
 }
