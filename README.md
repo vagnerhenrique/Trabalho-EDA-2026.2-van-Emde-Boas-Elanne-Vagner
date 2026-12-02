@@ -1,5 +1,9 @@
 # Árvore van Emde Boas esparsa — EDA 2026.2
 
+## Alunos:
+
+###  Maria Elanne Mendes Rodrigues (603463) Vagner Henrique (matrícula: 603486 )
+
 Implementação em **Java 17**, sem bibliotecas externas. Todo o algoritmo está em `Principal.java`. O programa mantém um multiconjunto de inteiros não negativos de 32 bits, com suporte a INC, REM, SUC, PRE e IMP. O projeto segue o [enunciado oficial](https://github.com/victoitor/Trabalho-EDA-2026.2-vEB/blob/main/TRABALHO.md).
 
 ## Compilar e executar
