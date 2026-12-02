@@ -1,0 +1,19 @@
+Validação — Java 17 (javac 21 --release 17)
+
+Testes oficiais: hashes Git dos 16 arquivos conferidos.
+testes/teste01.in: OK
+testes/teste02.in: OK
+testes/teste03.in: OK
+testes/teste04.in: OK
+testes/teste05.in: OK
+testes/teste06.in: OK
+testes/teste07.in: OK
+testes/teste08.in: OK
+
+Testes diferenciais:
+denso: 100,053 operações, comparação byte a byte OK
+esparso: 100,053 operações, comparação byte a byte OK
+misto: 100,053 operações, comparação byte a byte OK
+crescimento e esvaziamento: 122,412 operações, comparação byte a byte OK
+
+Total de operações diferenciais: 422571.
