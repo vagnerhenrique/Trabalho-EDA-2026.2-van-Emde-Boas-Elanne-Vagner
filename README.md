@@ -1,8 +1,6 @@
 # Árvore van Emde Boas esparsa — EDA 2026.2
 
-## Alunos:
-
-###  Maria Elanne Mendes Rodrigues (603463) Vagner Henrique (matrícula: 603486 )
+## Alunos: Maria Elanne Mendes Rodrigues (603463) Vagner Henrique (matrícula: 603486 )
 
 Implementação em **Java 17**, sem bibliotecas externas. Todo o algoritmo está em `Principal.java`. O programa mantém um multiconjunto de inteiros não negativos de 32 bits, com suporte a INC, REM, SUC, PRE e IMP. O projeto segue o [enunciado oficial](https://github.com/victoitor/Trabalho-EDA-2026.2-vEB/blob/main/TRABALHO.md).
 
@@ -91,7 +89,7 @@ Todas as classes abaixo estão em `Principal.java`.
 | Impressao | `Impressao` | Inicializa o visitante, o fluxo de saída e o acesso às contagens. |
 | Impressao | `visitar` | Escreve uma chave tantas vezes quanto sua multiplicidade. |
 
-`main` é o único método com nome obrigatório em inglês, por convenção da JVM. As classes de biblioteca mantêm seus nomes originais.
+
 
 Outros arquivos: `Makefile` (build, run, test e clean); `testes/` (os oito pares oficiais de entrada e saída); `validar.py` (testes diferenciais opcionais); `RESULTADOS.txt` (registro da validação).
 
